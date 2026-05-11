@@ -9,6 +9,7 @@ export type MiniMaxRuntimeConfig = {
   musicQueryPath?: string;
   musicCoverPath?: string;
   musicCoverQueryPath?: string;
+  musicCoverPreprocessPath?: string;
   lyricsGenerationPath?: string;
   imageUnderstandingPath?: string;
 };

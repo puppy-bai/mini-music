@@ -1,6 +1,6 @@
 import { MiniMaxRuntimeConfig } from "./types";
 
-const DEFAULT_BASE_URL = "https://api.minimax.io";
+const DEFAULT_BASE_URL = "https://api.minimaxi.com";
 
 export function resolveConfig(config?: MiniMaxRuntimeConfig) {
   const merged = {
@@ -16,9 +16,11 @@ export function resolveConfig(config?: MiniMaxRuntimeConfig) {
     musicGenerationPath:
       config?.musicGenerationPath?.trim() || "/v1/music_generation",
     musicQueryPath: config?.musicQueryPath?.trim() || "/v1/query/music_generation",
-    musicCoverPath: config?.musicCoverPath?.trim() || "/v1/music_cover",
+    musicCoverPath: config?.musicCoverPath?.trim() || "/v1/music_generation",
     musicCoverQueryPath:
-      config?.musicCoverQueryPath?.trim() || "/v1/query/music_cover",
+      config?.musicCoverQueryPath?.trim() || "/v1/query/music_generation",
+    musicCoverPreprocessPath:
+      config?.musicCoverPreprocessPath?.trim() || "/v1/music_cover_preprocess",
     lyricsGenerationPath:
       config?.lyricsGenerationPath?.trim() || "/v1/lyrics_generation",
     imageUnderstandingPath:
